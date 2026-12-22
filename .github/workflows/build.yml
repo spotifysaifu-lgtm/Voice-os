@@ -17,7 +17,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - name: Unpack project
-        run: if [ -f VoiceOS.zip ]; then unzip -o VoiceOS.zip; fi
+        run: if [ -f VoiceOS2.zip ]; then unzip -o VoiceOS2.zip; fi
       - name: Generate wrapper if missing
         run: if [ ! -f gradlew ]; then gradle wrapper --gradle-version 8.9; fi
       - run: chmod +x gradlew && ./gradlew assembleDebug --stacktrace
